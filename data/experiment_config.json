@@ -1,0 +1,18 @@
+{
+  "manuscript": "Relation-guided candidate-group search for online truck platooning with joint departure and speed decisions (KNOSYS-D-26-26793)",
+  "environment": {
+    "python": "3.14",
+    "execution": "single-threaded serial",
+    "hardware": "Intel Core i5-12400F CPU (6 cores / 12 threads), 16 GB RAM"
+  },
+  "default_parameters": {
+    "event_evaluation_budget_B_tau": 512,
+    "preliminary_ceiling_B_pre": 256,
+    "single_truck_ceiling_B_single": 128,
+    "decision_interval_seconds_Delta_t": 600,
+    "max_platoon_size_L_max": 3,
+    "fleet_sizes_N": [20, 50, 100, 200],
+    "network_file": "data/Arc.csv"
+  },
+  "notes": "Main experiments generate instances dynamically from fixed random seeds using the simulation scripts; no early pilot (B_tau=48) files are included."
+}
