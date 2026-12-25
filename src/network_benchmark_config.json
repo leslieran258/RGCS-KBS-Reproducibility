@@ -1,0 +1,11 @@
+{
+  "benchmark_name": "Synthetic fixed-route multi-OD KBS benchmark",
+  "topology": "network_data/Arc.csv",
+  "od_pairs": [[0,18],[1,15],[6,17],[3,14]],
+  "route_policy": "shortest fixed route; routing is not an action",
+  "decision_interval_minutes": 10,
+  "speed_kmh": [0,60,80,100],
+  "demand": "seeded dynamic requests using the existing synthetic request generator",
+  "relation_rule": "only vehicles with a positive shared-arc overlap may exchange route-overlap messages",
+  "evaluation_rule": "report unshaped operating objective, fuel saving, completion, violations, platoon-size distribution, and latency"
+}

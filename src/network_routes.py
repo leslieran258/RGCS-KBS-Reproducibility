@@ -3,7 +3,7 @@ import csv
 import heapq
 from pathlib import Path
 
-ARC_FILE = Path(__file__).resolve().parent / "network_data" / "Arc.csv"
+ARC_FILE = Path(__file__).resolve().parent.parent / "data" / "Arc.csv"
 
 def load_arcs(path=ARC_FILE):
     with open(path, newline="", encoding="utf-8-sig") as f:
