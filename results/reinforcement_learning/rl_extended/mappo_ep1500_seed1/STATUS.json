@@ -1,0 +1,8 @@
+{
+  "fleet": 20,
+  "method": "mappo",
+  "seed": 1,
+  "episode": 1500,
+  "total_episodes": 1500,
+  "elapsed_seconds": 216.32714530000158
+}

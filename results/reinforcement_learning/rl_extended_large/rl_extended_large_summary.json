@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "mappo",
+    "fleet": 50,
+    "seed": 0,
+    "episodes": 1000,
+    "train_sec": 460.4,
+    "mean_J": 7828.37,
+    "completion_pct": 100.0,
+    "mean_late": 0.0,
+    "mean_fuel_l": 21716.3
+  },
+  {
+    "kind": "qmix",
+    "fleet": 50,
+    "seed": 0,
+    "episodes": 1000,
+    "train_sec": 820.0,
+    "mean_J": 7833.52,
+    "completion_pct": 100.0,
+    "mean_late": 0.0,
+    "mean_fuel_l": 21664.8
+  },
+  {
+    "kind": "mappo",
+    "fleet": 200,
+    "seed": 0,
+    "episodes": 1000,
+    "train_sec": 1245.9,
+    "mean_J": 31399.6,
+    "completion_pct": 100.0,
+    "mean_late": 0.0,
+    "mean_fuel_l": 86004.0
+  },
+  {
+    "kind": "qmix",
+    "fleet": 200,
+    "seed": 0,
+    "episodes": 1000,
+    "train_sec": 5705.4,
+    "mean_J": 31061.02,
+    "completion_pct": 100.0,
+    "mean_late": 0.0,
+    "mean_fuel_l": 89389.8
+  }
+]

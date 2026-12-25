@@ -1,0 +1,29 @@
+{
+  "6": {
+    "n_instances": 10,
+    "mean_J_batch": 926.14,
+    "mean_J_rgcs": 926.97,
+    "mean_J_ref": 926.97,
+    "mean_gap_pct": 0.0,
+    "max_gap_pct": 0.0,
+    "exact_matches": 10
+  },
+  "8": {
+    "n_instances": 10,
+    "mean_J_batch": 1237.88,
+    "mean_J_rgcs": 1238.41,
+    "mean_J_ref": 1238.41,
+    "mean_gap_pct": 0.0,
+    "max_gap_pct": 0.0,
+    "exact_matches": 10
+  },
+  "10": {
+    "n_instances": 10,
+    "mean_J_batch": 1549.81,
+    "mean_J_rgcs": 1550.57,
+    "mean_J_ref": 1550.57,
+    "mean_gap_pct": 0.0,
+    "max_gap_pct": 0.0,
+    "exact_matches": 10
+  }
+}

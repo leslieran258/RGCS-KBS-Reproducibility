@@ -1,0 +1,22 @@
+{
+  "20": {
+    "platooned_steps": 6316,
+    "total_moving_steps": 6712,
+    "share_pct": 94.1
+  },
+  "50": {
+    "platooned_steps": 16839,
+    "total_moving_steps": 17102,
+    "share_pct": 98.46
+  },
+  "100": {
+    "platooned_steps": 33911,
+    "total_moving_steps": 34269,
+    "share_pct": 98.96
+  },
+  "200": {
+    "platooned_steps": 27065,
+    "total_moving_steps": 27322,
+    "share_pct": 99.06
+  }
+}

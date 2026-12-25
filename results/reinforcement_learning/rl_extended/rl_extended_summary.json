@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "qmix",
+    "seed": 1,
+    "episodes": 1500,
+    "train_sec": 519.3,
+    "mean_J": 3106.88,
+    "completion_pct": 100.0,
+    "mean_late": 0.0,
+    "mean_fuel_l": 8931.2
+  },
+  {
+    "kind": "qmix",
+    "seed": 0,
+    "episodes": 1500,
+    "train_sec": 521.3,
+    "mean_J": 3036.31,
+    "completion_pct": 99.0,
+    "mean_late": 0.1,
+    "mean_fuel_l": 9007.8
+  }
+]

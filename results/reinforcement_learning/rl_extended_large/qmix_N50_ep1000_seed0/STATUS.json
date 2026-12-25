@@ -1,0 +1,8 @@
+{
+  "fleet": 50,
+  "method": "qmix",
+  "seed": 0,
+  "episode": 1000,
+  "total_episodes": 1000,
+  "elapsed_seconds": 810.9415872000027
+}
