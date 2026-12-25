@@ -38,7 +38,8 @@ See `data/experiment_config.json` for the exact parameters used in the manuscrip
 | Manuscript / Response Report | Script | Output file(s) in `results/` |
 |---|---|---|
 | Table 2 Panel A (780-instance ablation) | `scripts/run_ccg_780.py`, `scripts/run_rgcs_ot_780.py` | `ccg_780.csv`, `ccg_780_summary.json`, `rgcs_ot_780.csv`, `rgcs_ot_780_summary.json` |
-| Table 2 Panel B (non-saturated stress tests) | `scripts/run_panelB_sa_ts_init.py`, `scripts/run_relaxed_panelB.py` | `panelB_sa_ts_init.csv` |
+| Table 2 Panel B (RGCS/CCG/CCG-OT/RGCS-OT stress-test ablation) | `scripts/run_relaxed_panelB.py` | `stress_probe_results.csv` |
+| Panel B SA/TS initialization comparison (Table 3) | `scripts/run_panelB_sa_ts_init.py` | `panelB_sa_ts_init.csv` |
 | Table 3 (SA/TS baselines) | `scripts/run_sa_ts_baselines.py`, `scripts/run_sa_ts_init.py` | `sa_ts_results.csv`, `sa_ts_init_results.csv` |
 | Figure 3 (overall platooning share) | `scripts/compute_platooning_share.py` | `platooning_share_summary.json` |
 | Table 8 (runtime & budget trade-off) | `scripts/run_table9_10_unified.py` | `table9_10_unified.json` |
