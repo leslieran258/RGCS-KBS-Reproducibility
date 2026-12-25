@@ -18,7 +18,7 @@ OUT=ROOT/'results_kbs_physical'
 METHODS=['idqn','vdn','qmix','mappo','centralized','distance_ppo','stage_ppo','relation_ppo']
 CONFIGS={**{'main_'+m:{'method':m} for m in METHODS},**scenarios.CONFIGS,
          'fuel_weight_low':{'fuel_cost_per_l':.05},'fuel_weight_high':{'fuel_cost_per_l':.2}}
-SOURCES=['arc_simulator.py','physical_arc_simulator.py','physical_fuel.py','run_physical_kbs.py','run_network_experiments.py','run_remaining_kbs.py','network_env.py','network_routes.py','final_main_experiments.py','train.py','network_data/Arc.csv']
+SOURCES=['arc_simulator.py','physical_arc_simulator.py','physical_fuel.py','run_physical_kbs.py','run_network_experiments.py','run_remaining_kbs.py','network_env.py','network_routes.py','final_main_experiments.py','train.py','../data/Arc.csv']
 
 def make_factory(cfg):
     scenarios.ArcSimulator=PhysicalArcSimulator
